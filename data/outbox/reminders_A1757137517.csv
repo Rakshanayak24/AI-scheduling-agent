@@ -1,0 +1,4 @@
+when,action,status,scheduled_at
+T-72h,reminder_email,pending,2025-09-06T12:15:17
+T-24h,reminder_email_sms_form_check,pending,2025-09-06T13:15:17
+T-2h,reminder_sms_confirm_or_cancel,pending,2025-09-06T14:15:17

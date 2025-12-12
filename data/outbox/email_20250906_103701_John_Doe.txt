@@ -1,0 +1,11 @@
+Subject: Appointment Confirmed - 2025-09-06 10:00
+
+Hi John,
+
+Your appointment with Dr_Sharma is confirmed.
+Location: Bangalore - Indiranagar
+Date: 2025-09-06 at 10:00 (Duration: 30 min)
+
+Please find the intake form attached in a separate email.
+
+- RagaAI Scheduling Agent
